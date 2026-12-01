@@ -506,22 +506,63 @@ export const EXPERIENCES = [
 export const PROJECTS = [
   {
     id: 'wire-rope-logger',
-    title: 'Wire Rope Tester Data Logger System',
+    title: 'Wire Rope Tester Data Logger System (MDL & LDA2K3)',
     group: 'Hardware & Instrumentation',
     category: 'Hardware & CAD',
     role: 'Mechanical CAD & Embedded Hardware Developer',
     period: 'October 2026 – Present',
-    metric: 'End-to-End Hardware + CAD',
+    metric: 'MDL V.1 / W.1 • 5 kHz • LDA2K3',
     summary:
-      'Engineered an industrial-grade data logger enclosure with a 3D CAD mechanical safety locking system, coupled with complete motherboard PCB assembly, soldering, continuity testing, and signal calibration for field wire rope inspection.',
+      'Engineered the MDL (Magnetic Data Logger V.1 USB-C & W.1 WiFi) hardware enclosure and PCB assembly paired with LDA2K3 (Logic Defect Analyzer Agrisa K3) real-time acquisition and ISO 4309 / K3 defect analysis software for Magnetic Rope Testing (MRT).',
     details: [
-      'Designed a mechanical safety locking system for the data logger cover using 3D CAD modeling to protect internal electronic assemblies from vibration, dust, and accidental opening during field inspections.',
-      'Evaluated dimensional tolerances, mechanical durability of the locking mechanism, and maintenance accessibility of the enclosure design prior to fabrication and assembly.',
-      'Executed motherboard production and assembly for the data logger, covering PCB preparation, electronic component mounting and soldering, and integration with power and sensor interfaces.',
-      'Performed electrical continuity checks, visual solder joint inspections, and functional circuit testing to verify motherboard reliability and prevent short circuits or signal interference.',
-      'Conducted system and signal calibration against standard reference benchmarks and validated end-to-end acquisition stability and storage reliability.',
+      'Designed the machined enclosure and mechanical safety locking cover in 3D CAD to protect internal PCB assemblies from field vibration, dust, and accidental opening.',
+      'Assembled and soldered the dual-channel (LF & LMA) data logger motherboard achieving 5 kHz fixed sampling (200 µs interval, 5× higher capture density) with USB-C (V.1) and WiFi + Battery (W.1) connectivity.',
+      'Calibrated signal acquisition for Zawada MD-20/MD-25/MD-20H/MD-25H magnetic sensor heads and validated field performance on crane wire ropes.',
+      'Integrated with LDA2K3 (Windows 10/11 & Android portable app) featuring Dynamic Highlight, Pulse Threshold, Broken Wire & Loss (mm²) defect inspection, and automated Indonesian K3 / ISO 4309 report generation.',
     ],
-    tags: ['3D CAD Enclosure', 'PCB Assembly & Soldering', 'Signal Calibration', 'Hardware Testing'],
+    tags: ['3D CAD Enclosure', 'MDL V.1 / W.1 (5 kHz)', 'PCB & Calibration', 'LDA2K3 Software'],
+    docs: [
+      {
+        src: '/gallery/mrt-mdl-hardware.png',
+        title: 'MDL Magnetic Data Logger (V.1 & W.1)',
+        caption: 'Machined silver & black portable data logger enclosures supporting USB-C (V.1) and WiFi + Battery (W.1) at 5 kHz fixed sampling.',
+      },
+      {
+        src: '/gallery/mrt-field-demo.png',
+        title: 'Live Crane Wire Rope MRT Field Test',
+        caption: 'Field inspection using magnetic sensor head paired with portable Android & MDL acquisition unit.',
+      },
+      {
+        src: '/gallery/mrt-lda2k3-recorder.png',
+        title: 'LDA2K3 Real-Time Signal Recorder',
+        caption: 'Dual-waveform Local Fault (LF) Voltage (mV) and LF Running Integral (mV·s) acquisition at 5,000 Hz.',
+      },
+      {
+        src: '/gallery/mrt-lda2k3-defect-analyzer.png',
+        title: 'LDA2K3 Defect & Highlight Inspector',
+        caption: 'Automated Broken Wire & Max Loss (2.8 mm²) classification table with CSV/ldaproj export.',
+      },
+      {
+        src: '/gallery/mrt-lda2k3-report-form.png',
+        title: 'Indonesian K3 / ISO 4309 Report Generator',
+        caption: 'Structured wire rope metadata and compliance reporting form inside LDA2K3.',
+      },
+      {
+        src: '/gallery/mrt-full-signal-overview.png',
+        title: 'Full Signal Overview (1,171,873 Samples)',
+        caption: 'Complete crane rope scan window captured during field demo testing.',
+      },
+      {
+        src: '/gallery/mrt-anomaly-highlight.png',
+        title: 'Anomaly Highlight (Loss: 5.09 mm² / 2.5%)',
+        caption: 'Zoomed defect inspection isolating localized wire rope anomaly at 8.39–8.44 m.',
+      },
+      {
+        src: '/gallery/mrt-lda2k3-software.png',
+        title: 'LDA2K3 Logic Defect Analyzer Suite',
+        caption: 'Companion Windows & Android software for real-time Magnetic Rope Testing analysis.',
+      },
+    ],
     accent: 'from-[#2c67ed] to-cyan-400',
   },
   {
@@ -1007,6 +1048,62 @@ export const SOLIDWORKS_PART_DOCS = [
 ];
 
 export const PHOTO_GALLERY = [
+  {
+    id: 'mrt-1',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'MDL Magnetic Data Logger (V.1 & W.1)',
+    caption: 'Portable silver & black hardware enclosures (USB-C V.1 and WiFi W.1, 5 kHz sampling).',
+    src: '/gallery/mrt-mdl-hardware.png',
+  },
+  {
+    id: 'mrt-2',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'Live Crane Wire Rope Field Demo',
+    caption: 'Field Magnetic Rope Testing (MRT) using sensor head and portable Android recorder.',
+    src: '/gallery/mrt-field-demo.png',
+  },
+  {
+    id: 'mrt-3',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'LDA2K3 Real-Time Signal Recorder',
+    caption: '5,000 Hz Local Fault (LF) Voltage and Running Integral live monitoring interface.',
+    src: '/gallery/mrt-lda2k3-recorder.png',
+  },
+  {
+    id: 'mrt-4',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'LDA2K3 Defect & Highlight Inspector',
+    caption: 'Broken wire identification, cross-sectional loss calculation (2.8 mm²) & CSV export.',
+    src: '/gallery/mrt-lda2k3-defect-analyzer.png',
+  },
+  {
+    id: 'mrt-5',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'K3 / ISO 4309 Report Metadata UI',
+    caption: 'Automated inspection compliance reporting module inside LDA2K3.',
+    src: '/gallery/mrt-lda2k3-report-form.png',
+  },
+  {
+    id: 'mrt-6',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'Full Signal Overview (1.17M Samples)',
+    caption: 'Complete crane rope scan window showing localized signal peaks.',
+    src: '/gallery/mrt-full-signal-overview.png',
+  },
+  {
+    id: 'mrt-7',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'Anomaly Highlight (Loss: 5.09 mm²)',
+    caption: 'Zoomed defect signature at 8.39–8.44 m (2.5% cross-sectional loss).',
+    src: '/gallery/mrt-anomaly-highlight.png',
+  },
+  {
+    id: 'mrt-8',
+    category: 'Wire Rope Tester (MDL & LDA2K3)',
+    title: 'LDA2K3 Analysis Software Suite',
+    caption: 'Logic Defect Analyzer Agrisa K3 for Windows 10/11 and Android.',
+    src: '/gallery/mrt-lda2k3-software.png',
+  },
   {
     id: 'cad-1',
     category: 'Engineering CAD Assemblies',

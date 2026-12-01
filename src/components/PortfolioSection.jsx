@@ -129,6 +129,7 @@ const CERT_FILTERS = ['Semua', 'Sertifikasi', 'Pelatihan', 'Sertifikat'];
 
 const GALLERY_CATEGORIES = [
   'All',
+  'Wire Rope Tester (MDL & LDA2K3)',
   'PJK3 Inspections',
   'Engineering CAD Assemblies',
   'SolidWorks CAD',
@@ -387,6 +388,48 @@ export default function PortfolioSection() {
                       </div>
 
                       <div className="mt-5 border-t border-white/10 pt-4">
+                        {project.docs && project.docs.length > 0 && (
+                          <div
+                            onClick={(e) => e.stopPropagation()}
+                            className="mb-3.5 flex flex-wrap gap-2"
+                          >
+                            {project.docs.slice(0, 4).map((docItem) => (
+                              <button
+                                key={docItem.src}
+                                type="button"
+                                onClick={() =>
+                                  setLightboxItem({
+                                    current: docItem,
+                                    list: project.docs,
+                                  })
+                                }
+                                title={docItem.title}
+                                className="group/thumb relative h-12 w-16 overflow-hidden rounded-lg border border-white/15 bg-black/50 transition hover:border-[#2c67ed] hover:shadow-[0_0_12px_rgba(44,103,237,0.45)]"
+                              >
+                                <img
+                                  src={docItem.src}
+                                  alt={docItem.title}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition duration-300 group-hover/thumb:scale-110"
+                                />
+                              </button>
+                            ))}
+                            {project.docs.length > 4 && (
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setLightboxItem({
+                                    current: project.docs[4],
+                                    list: project.docs,
+                                  })
+                                }
+                                className="flex h-12 items-center justify-center rounded-lg border border-[#2c67ed]/40 bg-[#2c67ed]/15 px-2.5 font-mono text-[10px] font-semibold text-blue-200 transition hover:bg-[#2c67ed] hover:text-white"
+                              >
+                                +{project.docs.length - 4} media
+                              </button>
+                            )}
+                          </div>
+                        )}
                         <div className="flex flex-wrap gap-1.5">
                           {project.tags.map((tag) => (
                             <span
@@ -400,7 +443,7 @@ export default function PortfolioSection() {
                         <div className="mt-4 flex items-center justify-between text-xs font-semibold text-[#6ea0ff]">
                           <span>
                             Inspect Full Details ({project.details.length} deliverables
-                            {project.docs ? ` • ${project.docs.length} drawings` : ''})
+                            {project.docs ? ` • ${project.docs.length} media` : ''})
                           </span>
                           <ExternalLink className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </div>
@@ -988,7 +1031,7 @@ export default function PortfolioSection() {
               {selectedProject.docs && selectedProject.docs.length > 0 && (
                 <div className="mt-5 border-t border-white/10 pt-4">
                   <p className="mb-2.5 font-mono text-[11px] font-semibold tracking-wider text-blue-300 uppercase">
-                    SolidWorks Part Drawing Documentation
+                    Project Media &amp; Documentation ({selectedProject.docs.length})
                   </p>
                   <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
                     {selectedProject.docs.map((docItem) => (
@@ -1002,13 +1045,13 @@ export default function PortfolioSection() {
                             list: selectedProject.docs,
                           });
                         }}
-                        className="group overflow-hidden rounded-xl border border-white/15 bg-white/95 p-1 transition hover:border-[#2c67ed]"
+                        className="group overflow-hidden rounded-xl border border-white/15 bg-black/50 p-1 transition hover:border-[#2c67ed]"
                         title={docItem.title}
                       >
                         <img
                           src={docItem.src}
                           alt={docItem.title}
-                          className="h-16 w-full object-contain transition group-hover:scale-105"
+                          className="h-16 w-full rounded-lg object-cover transition group-hover:scale-105"
                         />
                       </button>
                     ))}
