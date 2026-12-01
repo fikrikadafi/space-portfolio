@@ -130,6 +130,7 @@ const CERT_FILTERS = ['Semua', 'Sertifikasi', 'Pelatihan', 'Sertifikat'];
 const GALLERY_CATEGORIES = [
   'All',
   'Wire Rope Tester (MDL & LDA2K3)',
+  'Automation & Data Systems',
   'PJK3 Inspections',
   'Engineering CAD Assemblies',
   'SolidWorks CAD',
@@ -388,47 +389,60 @@ export default function PortfolioSection() {
                       </div>
 
                       <div className="mt-5 border-t border-white/10 pt-4">
-                        {project.docs && project.docs.length > 0 && (
-                          <div
-                            onClick={(e) => e.stopPropagation()}
-                            className="mb-3.5 flex flex-wrap gap-2"
-                          >
-                            {project.docs.slice(0, 4).map((docItem) => (
-                              <button
-                                key={docItem.src}
-                                type="button"
-                                onClick={() =>
-                                  setLightboxItem({
-                                    current: docItem,
-                                    list: project.docs,
-                                  })
-                                }
-                                title={docItem.title}
-                                className="group/thumb relative h-12 w-16 overflow-hidden rounded-lg border border-white/15 bg-black/50 transition hover:border-[#2c67ed] hover:shadow-[0_0_12px_rgba(44,103,237,0.45)]"
-                              >
-                                <img
-                                  src={docItem.src}
-                                  alt={docItem.title}
-                                  loading="lazy"
-                                  className="h-full w-full object-cover transition duration-300 group-hover/thumb:scale-110"
-                                />
-                              </button>
-                            ))}
-                            {project.docs.length > 4 && (
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  setLightboxItem({
-                                    current: project.docs[4],
-                                    list: project.docs,
-                                  })
-                                }
-                                className="flex h-12 items-center justify-center rounded-lg border border-[#2c67ed]/40 bg-[#2c67ed]/15 px-2.5 font-mono text-[10px] font-semibold text-blue-200 transition hover:bg-[#2c67ed] hover:text-white"
-                              >
-                                +{project.docs.length - 4} media
-                              </button>
-                            )}
+                        {project.docs && project.docs.length > 0 ? (
+                          <div onClick={(e) => e.stopPropagation()} className="mb-3.5">
+                            <div className="mb-2 flex items-center justify-between gap-2">
+                              <span className="font-mono text-[10px] font-semibold tracking-wider text-blue-300 uppercase">
+                                Visual Evidence ({project.docs.length})
+                              </span>
+                              {project.docs.length > 2 && (
+                                <button
+                                  type="button"
+                                  onClick={() => setSelectedProject(project)}
+                                  className="font-mono text-[10px] font-semibold text-blue-200 underline decoration-[#2c67ed]/60 underline-offset-2 transition hover:text-white"
+                                >
+                                  View all {project.docs.length} media →
+                                </button>
+                              )}
+                            </div>
+                            <div className="grid grid-cols-2 gap-2">
+                              {project.docs.slice(0, 2).map((docItem) => (
+                                <button
+                                  key={docItem.src}
+                                  type="button"
+                                  onClick={() =>
+                                    setLightboxItem({
+                                      current: docItem,
+                                      list: project.docs,
+                                    })
+                                  }
+                                  title={`${docItem.title} — ${docItem.caption}`}
+                                  className="group/thumb flex flex-col overflow-hidden rounded-xl border border-white/15 bg-black/45 text-left transition hover:border-[#2c67ed] hover:bg-[#2c67ed]/10"
+                                >
+                                  <div className="h-20 w-full overflow-hidden bg-black/60">
+                                    <img
+                                      src={docItem.src}
+                                      alt={docItem.title}
+                                      loading="lazy"
+                                      className="h-full w-full object-cover transition duration-300 group-hover/thumb:scale-105"
+                                    />
+                                  </div>
+                                  <div className="p-2">
+                                    <p className="line-clamp-1 text-[11px] font-semibold text-white">
+                                      {docItem.title}
+                                    </p>
+                                    <p className="mt-0.5 line-clamp-2 text-[10px] leading-snug text-slate-400">
+                                      {docItem.caption}
+                                    </p>
+                                  </div>
+                                </button>
+                              ))}
+                            </div>
                           </div>
+                        ) : (
+                          <p className="mb-3.5 rounded-xl border border-white/10 bg-white/[0.02] px-3 py-2 text-[11px] text-slate-400">
+                            Simulation study benchmarked against experimental tensile, compressive &amp; degradation datasets.
+                          </p>
                         )}
                         <div className="flex flex-wrap gap-1.5">
                           {project.tags.map((tag) => (
@@ -989,7 +1003,7 @@ export default function PortfolioSection() {
               exit={{ opacity: 0, scale: 0.94, y: 12 }}
               transition={{ type: 'spring', stiffness: 360, damping: 28 }}
               onClick={(e) => e.stopPropagation()}
-              className="glass-space relative w-full max-w-xl rounded-3xl border border-[#2c67ed]/50 p-6 shadow-[0_0_50px_rgba(44,103,237,0.4)] sm:p-8"
+              className="glass-space relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-[#2c67ed]/50 p-6 shadow-[0_0_50px_rgba(44,103,237,0.4)] sm:p-8"
             >
               <button
                 type="button"
@@ -1030,10 +1044,10 @@ export default function PortfolioSection() {
 
               {selectedProject.docs && selectedProject.docs.length > 0 && (
                 <div className="mt-5 border-t border-white/10 pt-4">
-                  <p className="mb-2.5 font-mono text-[11px] font-semibold tracking-wider text-blue-300 uppercase">
-                    Project Media &amp; Documentation ({selectedProject.docs.length})
+                  <p className="mb-3 font-mono text-[11px] font-semibold tracking-wider text-blue-300 uppercase">
+                    Project Media &amp; Documentation ({selectedProject.docs.length}) — Click any preview to zoom
                   </p>
-                  <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {selectedProject.docs.map((docItem) => (
                       <button
                         key={docItem.src}
@@ -1045,14 +1059,23 @@ export default function PortfolioSection() {
                             list: selectedProject.docs,
                           });
                         }}
-                        className="group overflow-hidden rounded-xl border border-white/15 bg-black/50 p-1 transition hover:border-[#2c67ed]"
-                        title={docItem.title}
+                        className="group flex flex-col overflow-hidden rounded-2xl border border-white/15 bg-black/50 text-left transition hover:border-[#2c67ed] hover:bg-[#2c67ed]/10"
                       >
-                        <img
-                          src={docItem.src}
-                          alt={docItem.title}
-                          className="h-16 w-full rounded-lg object-cover transition group-hover:scale-105"
-                        />
+                        <div className="h-32 w-full overflow-hidden bg-black/60 sm:h-36">
+                          <img
+                            src={docItem.src}
+                            alt={docItem.title}
+                            className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                          />
+                        </div>
+                        <div className="p-3">
+                          <h4 className="text-xs font-bold text-white transition group-hover:text-blue-200">
+                            {docItem.title}
+                          </h4>
+                          <p className="mt-1 text-[11px] leading-relaxed text-slate-300">
+                            {docItem.caption}
+                          </p>
+                        </div>
                       </button>
                     ))}
                   </div>
