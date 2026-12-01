@@ -9,7 +9,7 @@ export const PROFILE = {
   linkedin: 'https://www.linkedin.com/in/fikri-kdf',
   instagram: 'https://instagram.com/kadafi_mf',
   instagramHandle: '@Kadafi_mf',
-  github: 'https://github.com/fikri-kdf',
+  github: 'https://github.com/fikrikadafi',
   avatarUrl: '/profile-avatar.jpg',
   typingRoles: [
     'Junior Developer',

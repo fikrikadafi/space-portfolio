@@ -63,7 +63,7 @@ const SOCIAL_LINKS = [
   },
   {
     name: 'GitHub',
-    handle: 'github.com/fikri-kdf',
+    handle: 'github.com/fikrikadafi',
     href: PROFILE.github,
     icon: GithubIcon,
   },
