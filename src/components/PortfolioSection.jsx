@@ -131,6 +131,7 @@ const GALLERY_CATEGORIES = [
   'All',
   'Wire Rope Tester (MDL & LDA2K3)',
   'Automation & Data Systems',
+  'Auxetic Scaffold FSI',
   'PJK3 Inspections',
   'Engineering CAD Assemblies',
   'SolidWorks CAD',

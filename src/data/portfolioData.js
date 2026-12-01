@@ -633,6 +633,38 @@ export const PROJECTS = [
       'Validated simulation outputs within a high-accuracy 0–5% error margin against experimental tensile, compressive, and degradation datasets.',
     ],
     tags: ['COMSOL FSI', 'PLA/Mg/CaCO₃', 'Wall Shear Stress', 'Undergraduate Thesis'],
+    docs: [
+      {
+        src: '/gallery/fsi-transversal-velocity.png',
+        title: 'Transversal Flow Velocity Slice (HAT, DAS & Lattice)',
+        caption: 'COMSOL FSI slice comparison of transversal interstitial fluid velocity across Hybrid Auxetic Tesseract (HAT), Double Arrowhead Spear (DAS), and Lattice pore topologies.',
+      },
+      {
+        src: '/gallery/fsi-longitudinal-velocity.jpg',
+        title: 'Longitudinal Flow Velocity Slice Comparison',
+        caption: 'Longitudinal cross-section flow velocity contours illustrating how HAT, DAS, and Lattice scaffold channels distribute fluid perfusion.',
+      },
+      {
+        src: '/gallery/fsi-transversal-pressure.jpg',
+        title: 'Transversal Maximum Pressure Slice Plot',
+        caption: 'Transient FSI pressure gradient maps across all three bone scaffold geometries under compressive loading.',
+      },
+      {
+        src: '/gallery/fsi-longitudinal-wss.jpg',
+        title: 'Longitudinal Wall Shear Stress (WSS) Chart & Slices',
+        caption: 'Quantitative WSS vs. displacement curves (HAT: 21.5–50.3 Pa; DAS: 6.47–15.1 Pa; Lattice: 1.46–3.41 Pa) paired with 3D COMSOL WSS slices.',
+      },
+      {
+        src: '/gallery/fsi-permeability-results.png',
+        title: 'Scaffold Permeability vs. Displacement Benchmarks',
+        caption: 'Transversal and longitudinal permeability values across displacement steps (Δl = 0.0254–0.889), comparing HAT (10⁻¹³ m²), DAS (10⁻¹⁵ m²), and Lattice (10⁻¹⁷ m²).',
+      },
+      {
+        src: '/gallery/fsi-summary-metrics.png',
+        title: 'Multiphysics FSI Simulation Summary Metrics',
+        caption: 'Consolidated FSI ranges showing flow velocity (4.61×10⁻⁷ m/s on DAS), pressure drop (up to 1.35 Pa), von Mises stress (1.02–10.9 N/m²), and optimal DAS WSS (5–15 Pa).',
+      },
+    ],
     accent: 'from-sky-400 to-[#2c67ed]',
   },
   {
@@ -1490,6 +1522,48 @@ export const PHOTO_GALLERY = [
     title: 'Project Management Task Tracker Dashboard',
     caption: 'Multi-sheet task operations dashboard integrating status/priority/workload charts and Kanban tracking.',
     src: '/gallery/auto-project-task-tracker.jpg',
+  },
+  {
+    id: 'fsi-1',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Transversal Flow Velocity Slice (HAT, DAS & Lattice)',
+    caption: 'COMSOL FSI slice comparison of transversal fluid velocity across Hybrid Auxetic Tesseract, Double Arrowhead Spear, and Lattice scaffolds.',
+    src: '/gallery/fsi-transversal-velocity.png',
+  },
+  {
+    id: 'fsi-2',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Longitudinal Flow Velocity Slice Comparison',
+    caption: 'Longitudinal flow velocity distribution across HAT, DAS, and Lattice pore channels under transient perfusion.',
+    src: '/gallery/fsi-longitudinal-velocity.jpg',
+  },
+  {
+    id: 'fsi-3',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Transversal Maximum Pressure Slice Plot',
+    caption: 'COMSOL FSI maximum pressure gradient maps across HAT, DAS, and Lattice scaffold structures.',
+    src: '/gallery/fsi-transversal-pressure.jpg',
+  },
+  {
+    id: 'fsi-4',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Longitudinal Wall Shear Stress (WSS) Chart & Slices',
+    caption: 'Quantitative WSS curves vs. displacement (HAT: 21.5–50.3 Pa; DAS: 6.47–15.1 Pa; Lattice: 1.46–3.41 Pa) and 3D slice plots.',
+    src: '/gallery/fsi-longitudinal-wss.jpg',
+  },
+  {
+    id: 'fsi-5',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Scaffold Permeability vs. Displacement Table & Curve',
+    caption: 'Transversal & longitudinal permeability benchmarks across displacement steps for HAT, DAS, and Lattice topologies.',
+    src: '/gallery/fsi-permeability-results.png',
+  },
+  {
+    id: 'fsi-6',
+    category: 'Auxetic Scaffold FSI',
+    title: 'Multiphysics FSI Simulation Summary Metrics',
+    caption: 'Summary table of velocity, pressure drop, permeability, von Mises stress, and optimal 5–15 Pa WSS for bone scaffold design.',
+    src: '/gallery/fsi-summary-metrics.png',
   },
 ];
 
