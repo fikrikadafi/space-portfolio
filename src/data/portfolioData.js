@@ -350,6 +350,20 @@ export const EXPERIENCES = [
     ],
   },
   {
+    id: 'freelance-cae-automation',
+    category: 'Work',
+    role: 'Freelance Mechanical Design, CAE Simulation & Automation Engineer',
+    organization: 'Independent Client Consulting',
+    location: 'Remote / Indonesia',
+    period: '2019 – Present',
+    highlight: 'CAD/FEA Consulting & Workflow Automation',
+    bullets: [
+      'Delivered custom 3D CAD modeling and structural/thermal-fluid finite element simulations (SolidWorks, ANSYS, COMSOL) for engineering clients since 2019.',
+      'Developed automated Excel and Google Sheets ecosystems alongside real-time chat-based data entry bots (Telegram Bot API, AI chat agents, and Google Apps Script webhooks) for productivity and operational tracking.',
+      'Engineered dynamic scheduling trackers, automated reminder workflows, and multi-physics verification reports tailored to client technical specifications.',
+    ],
+  },
+  {
     id: 'telpp-intern',
     category: 'Internship',
     role: 'Student Intern (Mechanical Maintenance Department — Hydraulic Unit)',
@@ -666,6 +680,24 @@ export const PROJECTS = [
       },
     ],
     accent: 'from-indigo-500 to-[#2c67ed]',
+  },
+  {
+    id: 'chat-spreadsheet-automation',
+    title: 'Chat-to-Spreadsheet Workflow & Data Automation System',
+    group: 'Automation & Data Systems',
+    category: 'Automation & Data Systems',
+    role: 'Workflow & Spreadsheet Automation Developer',
+    period: '2019 – Present',
+    metric: 'Real-Time Chat & Sheet Pipelines',
+    summary:
+      'Engineered custom Excel and Google Sheets automation ecosystems since 2019, evolving into real-time chat-based data logging and scheduling pipelines using Telegram bots, AI chat agents, and Google Apps Script webhooks to eliminate manual data entry.',
+    details: [
+      'Built real-time chat-to-sheet pipelines featuring automated timestamping, interactive inline selection buttons, and dynamic progress percentage calculations.',
+      'Developed custom Excel and Google Sheets automation formulas, dynamic scheduling trackers, and automated reminder workflows for daily operational efficiency.',
+      'Integrated Telegram Bot API webhooks and AI chat agent triggers with Google Apps Script to synchronize structured operational logs without manual spreadsheet entry.',
+    ],
+    tags: ['Google Apps Script', 'Telegram Bot API', 'Excel Automation', 'Webhooks'],
+    accent: 'from-[#2c67ed] to-emerald-400',
   },
 ];
 

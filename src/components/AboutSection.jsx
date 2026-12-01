@@ -144,23 +144,17 @@ export default function AboutSection() {
               </div>
             </div>
 
-            <div className="mt-6 grid w-full grid-cols-2 gap-2.5 border-t border-white/10 pt-5 text-left">
+            <div className="mt-6 grid w-full grid-cols-1 gap-2.5 border-t border-white/10 pt-5 text-left">
               <div className="rounded-xl bg-white/[0.03] p-3">
                 <p className="font-mono text-[10px] text-slate-400 uppercase">Languages</p>
                 <p className="mt-0.5 text-xs font-medium text-slate-200">
-                  ID (Fluent) • EN (Int.)
+                  Indonesian (Fluent) • English (Intermediate)
                 </p>
               </div>
               <div className="rounded-xl bg-white/[0.03] p-3">
-                <p className="font-mono text-[10px] text-slate-400 uppercase">Concentration</p>
-                <p className="mt-0.5 text-xs font-medium text-slate-200">
-                  Energy Conversion
-                </p>
-              </div>
-              <div className="col-span-2 rounded-xl bg-white/[0.03] p-3">
                 <p className="font-mono text-[10px] text-slate-400 uppercase">Focus</p>
                 <p className="mt-1 text-xs leading-relaxed font-medium text-slate-200">
-                  Maintenance Engineering • Equipment Reliability • Technical Inspection (NDT) • Mechanical Design &amp; CAE
+                  Industrial Equipment Inspection (OHS &amp; NDT) • Heavy-Duty Hydraulic Maintenance (HPU) • 3D CAD &amp; Multiphysics CAE (SolidWorks, ANSYS, COMSOL) • Workflow &amp; Spreadsheet Automation
                 </p>
               </div>
             </div>

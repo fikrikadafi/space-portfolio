@@ -38,6 +38,7 @@ const PROJECT_GROUPS = [
   'CAD & Automotive',
   'Inspection & Reliability',
   'Hardware & Instrumentation',
+  'Automation & Data Systems',
 ];
 
 const DISCIPLINE_FILTERS = [
