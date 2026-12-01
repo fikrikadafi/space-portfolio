@@ -148,13 +148,19 @@ export default function AboutSection() {
               <div className="rounded-xl bg-white/[0.03] p-3">
                 <p className="font-mono text-[10px] text-slate-400 uppercase">Languages</p>
                 <p className="mt-0.5 text-xs font-medium text-slate-200">
-                  ID (Fluent) • EN
+                  ID (Fluent) • EN (Int.)
                 </p>
               </div>
               <div className="rounded-xl bg-white/[0.03] p-3">
-                <p className="font-mono text-[10px] text-slate-400 uppercase">Focus</p>
+                <p className="font-mono text-[10px] text-slate-400 uppercase">Concentration</p>
                 <p className="mt-0.5 text-xs font-medium text-slate-200">
-                  CAE • NDT • Dev
+                  Energy Conversion
+                </p>
+              </div>
+              <div className="col-span-2 rounded-xl bg-white/[0.03] p-3">
+                <p className="font-mono text-[10px] text-slate-400 uppercase">Focus</p>
+                <p className="mt-1 text-xs leading-relaxed font-medium text-slate-200">
+                  Maintenance Engineering • Equipment Reliability • Technical Inspection (NDT) • Mechanical Design &amp; CAE
                 </p>
               </div>
             </div>
