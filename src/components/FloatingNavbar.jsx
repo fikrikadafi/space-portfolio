@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Rocket } from 'lucide-react';
+import { Compass } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 const NAV_ITEMS = [
@@ -52,12 +52,12 @@ export default function FloatingNavbar() {
         aria-label="Primary Navigation"
         className={`relative flex items-center justify-between gap-2 rounded-full border px-2.5 py-2 transition-all duration-300 sm:px-4 ${
           scrolled
-            ? 'border-[#2c67ed]/55 bg-[#050918]/85 shadow-[0_0_32px_rgba(44,103,237,0.42)]'
-            : 'border-[#2c67ed]/40 bg-[#060b1c]/75 shadow-[0_0_24px_rgba(44,103,237,0.28)]'
+            ? 'border-[#6b8e5a]/55 bg-[#0c0f0c]/88 shadow-[0_12px_36px_rgba(0,0,0,0.65),0_0_24px_rgba(85,122,70,0.28)]'
+            : 'border-zinc-700/70 bg-[#101310]/80 shadow-[0_8px_28px_rgba(0,0,0,0.5)]'
         } backdrop-blur-xl`}
       >
-        {/* Top subtle glowing line accent */}
-        <span className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-[#2c67ed] to-transparent opacity-90" />
+        {/* Top subtle moss-gradient highlight */}
+        <span className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-[#7ea46d] to-transparent opacity-85" />
 
         {/* Brand Monogram */}
         <button
@@ -65,11 +65,11 @@ export default function FloatingNavbar() {
           onClick={() => scrollToSection('home')}
           className="group flex items-center gap-2 rounded-full px-2.5 py-1.5 text-left transition hover:bg-white/5"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#2c67ed]/20 font-mono text-xs font-semibold text-[#6ea0ff] ring-1 ring-[#2c67ed]/60 shadow-[0_0_14px_rgba(44,103,237,0.5)]">
+          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-zinc-800 to-[#395530] font-tnr text-xs font-bold text-[#c7dab9] ring-1 ring-[#6c935c]/60 shadow-[0_0_12px_rgba(85,122,70,0.35)]">
             {PROFILE.monogram}
           </span>
-          <span className="hidden font-display text-xs font-semibold tracking-wider text-slate-200 uppercase sm:inline">
-            Fikri<span className="text-[#2c67ed]">.</span>
+          <span className="hidden font-tnr text-sm font-bold tracking-wide text-zinc-100 sm:inline">
+            Fikri<span className="text-[#8ab076]">.</span>
           </span>
         </button>
 
@@ -83,14 +83,14 @@ export default function FloatingNavbar() {
                   type="button"
                   onClick={() => scrollToSection(item.id)}
                   className={`relative rounded-full px-3 py-1.5 text-xs font-medium transition-colors sm:px-4 sm:text-sm ${
-                    isActive ? 'text-white' : 'text-slate-400 hover:text-slate-100'
+                    isActive ? 'text-white' : 'text-zinc-400 hover:text-zinc-100'
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="activeNavPill"
                       transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                      className="absolute inset-0 rounded-full bg-[#2c67ed] shadow-[0_0_20px_rgba(44,103,237,0.7)]"
+                      className="absolute inset-0 rounded-full bg-gradient-to-r from-[#3f5936] via-[#557a46] to-[#688f57] shadow-[0_0_20px_rgba(85,122,70,0.55)]"
                     />
                   )}
                   <span className="relative z-10">{item.label}</span>
@@ -100,13 +100,13 @@ export default function FloatingNavbar() {
           })}
         </ul>
 
-        {/* Quick Launch CTA */}
+        {/* Quick Connect CTA */}
         <button
           type="button"
           onClick={() => scrollToSection('contact')}
-          className="hidden items-center gap-1.5 rounded-full border border-[#2c67ed]/50 bg-[#2c67ed]/15 px-3 py-1.5 text-xs font-medium text-blue-200 transition hover:bg-[#2c67ed] hover:text-white hover:shadow-[0_0_20px_rgba(44,103,237,0.6)] sm:inline-flex"
+          className="hidden items-center gap-1.5 rounded-full border border-[#6c935c]/50 bg-[#557a46]/15 px-3 py-1.5 text-xs font-medium text-[#c5d9b8] transition hover:bg-gradient-to-r hover:from-[#4a6b3e] hover:to-[#638b52] hover:text-white hover:shadow-[0_0_18px_rgba(85,122,70,0.45)] sm:inline-flex"
         >
-          <Rocket className="h-3.5 w-3.5" />
+          <Compass className="h-3.5 w-3.5" />
           <span>Connect</span>
         </button>
       </nav>

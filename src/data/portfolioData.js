@@ -563,7 +563,7 @@ export const PROJECTS = [
         caption: 'Companion Windows & Android software for real-time Magnetic Rope Testing analysis.',
       },
     ],
-    accent: 'from-[#2c67ed] to-cyan-400',
+    accent: 'from-zinc-700 via-[#3b5432] to-[#6d945c]',
   },
   {
     id: 'multiphysics-cae',
@@ -614,7 +614,7 @@ export const PROJECTS = [
         caption: 'Precision bushing, M20×2.5 clevis rod end, and bolted keep plate engineering drawings ready for workshop production.',
       },
     ],
-    accent: 'from-blue-500 to-indigo-500',
+    accent: 'from-zinc-600 via-[#354c2e] to-[#557a46]',
   },
   {
     id: 'auxetic-scaffold',
@@ -665,7 +665,7 @@ export const PROJECTS = [
         caption: 'Consolidated FSI ranges showing flow velocity (4.61×10⁻⁷ m/s on DAS), pressure drop (up to 1.35 Pa), von Mises stress (1.02–10.9 N/m²), and optimal DAS WSS (5–15 Pa).',
       },
     ],
-    accent: 'from-sky-400 to-[#2c67ed]',
+    accent: 'from-[#4d6f42] via-zinc-700 to-[#8ab076]',
   },
   {
     id: 'sriwijaya-chassis',
@@ -701,7 +701,7 @@ export const PROJECTS = [
         caption: 'Finisher Rank 5 national achievement after structural frame weight optimization and track validation.',
       },
     ],
-    accent: 'from-[#2c67ed] to-violet-500',
+    accent: 'from-zinc-700 via-[#2e4429] to-[#7ea46d]',
   },
   {
     id: 'devaval-nozzle-cfd',
@@ -736,7 +736,7 @@ export const PROJECTS = [
         caption: 'Measuring nozzle pressure ratios and choked-flow regimes with undergraduate mechanical engineering cohorts.',
       },
     ],
-    accent: 'from-cyan-500 to-[#2c67ed]',
+    accent: 'from-[#557a46] via-zinc-800 to-[#8ca87c]',
   },
   {
     id: 'ohs-industrial-inspection',
@@ -782,7 +782,7 @@ export const PROJECTS = [
         caption: 'Systematic 210-point preventive maintenance check across industrial hydraulic lines, gauges, and directional manifolds.',
       },
     ],
-    accent: 'from-indigo-500 to-[#2c67ed]',
+    accent: 'from-zinc-800 via-[#3f5936] to-[#6e965b]',
   },
   {
     id: 'chat-spreadsheet-automation',
@@ -862,7 +862,7 @@ export const PROJECTS = [
         caption: 'Multi-sheet task tracker combining interactive status/priority/workload charts, Kanban stages, and automated filter views.',
       },
     ],
-    accent: 'from-[#2c67ed] to-emerald-400',
+    accent: 'from-[#3a5232] via-[#557a46] to-[#a3b18a]',
   },
 ];
 

@@ -2,13 +2,13 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Check,
+  Compass,
   Copy,
   Mail,
   MapPin,
   MessageSquare,
   Phone,
   Send,
-  Sparkles,
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
@@ -116,16 +116,16 @@ export default function ContactSection() {
           transition={{ duration: 0.6 }}
           className="mb-14 text-center"
         >
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#2c67ed]/40 bg-[#2c67ed]/10 px-4 py-1 font-mono text-xs tracking-widest text-blue-300 uppercase">
-            <Sparkles className="h-3.5 w-3.5 text-[#2c67ed]" />
-            Open Frequency
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#6c935c]/45 bg-gradient-to-r from-zinc-900/90 to-[#1f2c1c]/80 px-4 py-1 font-mono text-xs tracking-widest text-[#bfd4b2] uppercase">
+            <Compass className="h-3.5 w-3.5 text-[#7ea46d]" />
+            Direct Collaboration
           </span>
           <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
-            Get In <span className="text-[#2c67ed]">Touch</span>
+            Get In <span className="font-tnr italic text-[#8ab076]">Touch</span>
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-sm text-slate-400 sm:text-base">
-            Have an engineering project, technical inspection inquiry, or tech
-            collaboration in mind? Send a transmission across the cosmos.
+          <p className="text-copy-justify mx-auto mt-3 max-w-2xl text-sm text-zinc-400 sm:text-base">
+            Have an engineering project, technical inspection requirement, CAE simulation task,
+            or workflow automation inquiry? Reach out directly using the channels below.
           </p>
         </motion.div>
 
@@ -138,23 +138,23 @@ export default function ContactSection() {
             transition={{ duration: 0.6 }}
             className="flex flex-col justify-between gap-6 lg:col-span-5"
           >
-            <div className="glass-space rounded-3xl border border-white/10 p-7">
-              <h3 className="font-display text-2xl font-bold text-white">
-                Let’s Connect
+            <div className="glass-panel rounded-3xl border border-zinc-800 p-7">
+              <h3 className="font-tnr text-2xl font-bold text-white">
+                Let&rsquo;s Connect
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                Available for Mechanical Engineering, CAE/FEA simulation, OHS
-                technical inspection, and junior tech/software collaborations.
+              <p className="text-copy-justify mt-2 text-sm leading-relaxed text-zinc-400">
+                Available for Mechanical Engineering, 3D CAD &amp; CAE/FEA simulation, OHS
+                technical inspection, and automated spreadsheet &amp; bot workflow systems.
               </p>
 
               <div className="mt-6 space-y-3.5">
-                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/[0.025] p-3.5">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/50 p-3.5">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2c67ed]/20 text-[#6ea0ff]">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-800 to-[#2e4429] text-[#bfd4b2]">
                       <Mail className="h-4 w-4" />
                     </div>
                     <div>
-                      <p className="font-mono text-[10px] text-slate-400 uppercase">
+                      <p className="font-mono text-[10px] text-zinc-400 uppercase">
                         Email
                       </p>
                       <p className="text-sm font-medium text-white">
@@ -166,22 +166,22 @@ export default function ContactSection() {
                     type="button"
                     onClick={handleCopyEmail}
                     title="Copy email"
-                    className="rounded-lg border border-white/10 bg-white/5 p-2 text-slate-300 transition hover:border-[#2c67ed] hover:text-white"
+                    className="rounded-lg border border-zinc-700 bg-zinc-900 p-2 text-zinc-300 transition hover:border-[#7ea46d] hover:text-white"
                   >
                     {copied ? (
-                      <Check className="h-4 w-4 text-emerald-400" />
+                      <Check className="h-4 w-4 text-[#8eb67c]" />
                     ) : (
                       <Copy className="h-4 w-4" />
                     )}
                   </button>
                 </div>
 
-                <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.025] p-3.5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2c67ed]/20 text-[#6ea0ff]">
+                <div className="flex items-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/50 p-3.5">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-800 to-[#2e4429] text-[#bfd4b2]">
                     <Phone className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="font-mono text-[10px] text-slate-400 uppercase">
+                    <p className="font-mono text-[10px] text-zinc-400 uppercase">
                       Phone / WhatsApp
                     </p>
                     <p className="text-sm font-medium text-white">
@@ -190,13 +190,13 @@ export default function ContactSection() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.025] p-3.5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2c67ed]/20 text-[#6ea0ff]">
+                <div className="flex items-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/50 p-3.5">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-800 to-[#2e4429] text-[#bfd4b2]">
                     <MapPin className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="font-mono text-[10px] text-slate-400 uppercase">
-                      Base Station
+                    <p className="font-mono text-[10px] text-zinc-400 uppercase">
+                      Location
                     </p>
                     <p className="text-sm font-medium text-white">
                       {PROFILE.location}
@@ -217,14 +217,14 @@ export default function ContactSection() {
                     target="_blank"
                     rel="noreferrer"
                     whileHover={{ y: -3 }}
-                    className="glass-space group flex items-center gap-3 rounded-2xl border border-[#2c67ed]/30 p-4 transition last:col-span-2 hover:border-[#2c67ed] hover:shadow-[0_0_24px_rgba(44,103,237,0.3)]"
+                    className="glass-panel group flex items-center gap-3 rounded-2xl border border-zinc-800 p-4 transition last:col-span-2 hover:border-[#6c935c]/70 hover:shadow-[0_8px_24px_rgba(79,114,68,0.28)]"
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#2c67ed]/20 text-[#6ea0ff] transition group-hover:bg-[#2c67ed] group-hover:text-white">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#557a46]/25 text-[#bfd4b2] transition group-hover:bg-[#557a46] group-hover:text-white">
                       <Icon className="h-4 w-4" />
                     </span>
                     <div className="min-w-0">
                       <p className="text-xs font-bold text-white">{social.name}</p>
-                      <p className="truncate font-mono text-[10px] text-slate-400">
+                      <p className="truncate font-mono text-[10px] text-zinc-400">
                         {social.handle}
                       </p>
                     </div>
@@ -240,7 +240,7 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="glass-space rounded-3xl border border-[#2c67ed]/35 p-7 shadow-[0_0_40px_rgba(44,103,237,0.14)] sm:p-8 lg:col-span-7"
+            className="glass-panel rounded-3xl border border-[#6c935c]/35 p-7 shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:p-8 lg:col-span-7"
           >
             {submitted ? (
               <motion.div
@@ -248,24 +248,24 @@ export default function ContactSection() {
                 animate={{ opacity: 1, scale: 1 }}
                 className="flex h-full min-h-[360px] flex-col items-center justify-center text-center"
               >
-                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#2c67ed]/20 text-[#6ea0ff] ring-2 ring-[#2c67ed] shadow-[0_0_30px_rgba(44,103,237,0.5)]">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#557a46]/25 text-[#bfd4b2] ring-2 ring-[#6c935c] shadow-[0_0_28px_rgba(85,122,70,0.45)]">
                   <Send className="h-7 w-7" />
                 </div>
-                <h3 className="mt-5 font-display text-2xl font-bold text-white">
-                  Transmission Prepared!
+                <h3 className="mt-5 font-tnr text-2xl font-bold text-white">
+                  Inquiry Prepared!
                 </h3>
-                <p className="mt-2 max-w-md text-sm text-slate-300">
+                <p className="text-copy-justify mt-2 max-w-md text-sm text-zinc-300">
                   Thank you, <span className="font-semibold text-white">{formData.name}</span>.
-                  Your message is ready to launch directly to{' '}
-                  <span className="font-mono text-blue-300">{PROFILE.email}</span>.
+                  Your message is ready to send directly to{' '}
+                  <span className="font-mono text-[#a5bf97]">{PROFILE.email}</span>.
                 </p>
                 <div className="mt-6 flex flex-wrap justify-center gap-3">
                   <a
                     href={mailtoHref}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#2c67ed] px-6 py-3 text-sm font-semibold text-white shadow-[0_0_25px_rgba(44,103,237,0.65)] transition hover:bg-[#3a75f5]"
+                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#3f5936] via-[#557a46] to-[#688f57] px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(79,114,68,0.45)] transition hover:brightness-110"
                   >
                     <Mail className="h-4 w-4" />
-                    <span>Launch in Email Client</span>
+                    <span>Open in Email Client</span>
                   </a>
                   <button
                     type="button"
@@ -273,7 +273,7 @@ export default function ContactSection() {
                       setSubmitted(false);
                       setFormData({ name: '', email: '', subject: '', message: '' });
                     }}
-                    className="rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-[#2c67ed] hover:text-white"
+                    className="rounded-full border border-zinc-700 bg-zinc-900/70 px-5 py-3 text-sm font-medium text-zinc-300 transition hover:border-[#7ea46d] hover:text-white"
                   >
                     Send Another
                   </button>
@@ -285,7 +285,7 @@ export default function ContactSection() {
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="mb-2 block font-mono text-xs text-slate-300 uppercase"
+                      className="mb-2 block font-mono text-xs text-zinc-300 uppercase"
                     >
                       Your Name
                     </label>
@@ -297,13 +297,13 @@ export default function ContactSection() {
                       value={formData.name}
                       onChange={handleChange}
                       placeholder="John Doe"
-                      className="w-full rounded-xl border border-white/10 bg-[#040712]/80 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-[#2c67ed] focus:shadow-[0_0_18px_rgba(44,103,237,0.35)]"
+                      className="w-full rounded-xl border border-zinc-800 bg-[#0b0d0b]/90 px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#6c935c] focus:shadow-[0_0_16px_rgba(85,122,70,0.3)]"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="mb-2 block font-mono text-xs text-slate-300 uppercase"
+                      className="mb-2 block font-mono text-xs text-zinc-300 uppercase"
                     >
                       Email Address
                     </label>
@@ -315,7 +315,7 @@ export default function ContactSection() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="you@example.com"
-                      className="w-full rounded-xl border border-white/10 bg-[#040712]/80 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-[#2c67ed] focus:shadow-[0_0_18px_rgba(44,103,237,0.35)]"
+                      className="w-full rounded-xl border border-zinc-800 bg-[#0b0d0b]/90 px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#6c935c] focus:shadow-[0_0_16px_rgba(85,122,70,0.3)]"
                     />
                   </div>
                 </div>
@@ -323,7 +323,7 @@ export default function ContactSection() {
                 <div>
                   <label
                     htmlFor="contact-subject"
-                    className="mb-2 block font-mono text-xs text-slate-300 uppercase"
+                    className="mb-2 block font-mono text-xs text-zinc-300 uppercase"
                   >
                     Subject
                   </label>
@@ -335,14 +335,14 @@ export default function ContactSection() {
                     value={formData.subject}
                     onChange={handleChange}
                     placeholder="Collaboration / Engineering Inquiry"
-                    className="w-full rounded-xl border border-white/10 bg-[#040712]/80 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-[#2c67ed] focus:shadow-[0_0_18px_rgba(44,103,237,0.35)]"
+                    className="w-full rounded-xl border border-zinc-800 bg-[#0b0d0b]/90 px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#6c935c] focus:shadow-[0_0_16px_rgba(85,122,70,0.3)]"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="contact-message"
-                    className="mb-2 block font-mono text-xs text-slate-300 uppercase"
+                    className="mb-2 block font-mono text-xs text-zinc-300 uppercase"
                   >
                     Message
                   </label>
@@ -354,7 +354,7 @@ export default function ContactSection() {
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Tell me about your project, simulation requirement, or opportunity..."
-                    className="w-full resize-none rounded-xl border border-white/10 bg-[#040712]/80 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-[#2c67ed] focus:shadow-[0_0_18px_rgba(44,103,237,0.35)]"
+                    className="w-full resize-none rounded-xl border border-zinc-800 bg-[#0b0d0b]/90 px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#6c935c] focus:shadow-[0_0_16px_rgba(85,122,70,0.3)]"
                   />
                 </div>
 
@@ -362,7 +362,7 @@ export default function ContactSection() {
                   whileHover={{ scale: 1.01 }}
                   whileTap={{ scale: 0.99 }}
                   type="submit"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#2c67ed] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_28px_rgba(44,103,237,0.6)] transition hover:bg-[#3a75f5] hover:shadow-[0_0_38px_rgba(44,103,237,0.8)]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#3a5232] via-[#557a46] to-[#6b9459] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_rgba(79,114,68,0.45)] transition hover:brightness-110 hover:shadow-[0_10px_34px_rgba(95,138,79,0.6)]"
                 >
                   <Send className="h-4 w-4" />
                   <span>Send Message</span>
